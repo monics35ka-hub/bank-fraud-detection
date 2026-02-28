@@ -1,0 +1,18 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bank Fraud Detection</title>
+</head>
+<body>
+    <h2>Bank Fraud Detection System</h2>
+    <form action="/predict" method="post">
+        Amount: <input type="text" name="amount"><br><br>
+        Old Balance (Sender): <input type="text" name="oldbalanceOrg"><br><br>
+        New Balance (Sender): <input type="text" name="newbalanceOrig"><br><br>
+        Old Balance (Receiver): <input type="text" name="oldbalanceDest"><br><br>
+        New Balance (Receiver): <input type="text" name="newbalanceDest"><br><br>
+        <input type="submit" value="Predict Fraud">
+    </form>
+</body>
+</html>
